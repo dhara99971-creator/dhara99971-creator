@@ -13,4 +13,29 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+--
+# Hi, I'm Dhara Pandey 👋
+
+🎓 BCA Cyber Security Student at KR Mangalam University.
+
+## About Me
+I am a beginner developer interested in Cyber Security, programming and Linux.
+
+## Skills
+
+| Technology | Skill |
+|---|---|
+| Python | Beginner |
+| Linux | Beginner |
+| Git & GitHub | Beginner |
+| HTML | Beginner |
+| Bash Scripting | Beginner |
+
+## My Project
+
+- [Developer Ecosystem Portfolio](https://github.com/dhara99971-creator/DeveloperPortfolio)
+
+## Connect With Me
+
+- [GitHub](https://github.com/dhara99971-creator)
+- [LinkedIn](https://www.linkedin.com/in/dhara-pandey-009809430)
